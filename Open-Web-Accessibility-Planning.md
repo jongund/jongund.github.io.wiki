@@ -3,7 +3,7 @@
   * Setup bank account
 * Services
   * Consulting (hourly rate)
-  * Workshops
+  * [Workshops](https://github.com/jongund/jongund.github.io/wiki/Web-Accessibility-Workshop-Planning)
 * Marketing
   * Calling and sending information
   
