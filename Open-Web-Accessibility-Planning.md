@@ -1,5 +1,6 @@
 ## To Do List
 * Setup LLC
+  * Use Legal Zoom
   * Setup bank account
 * Services
   * Consulting (hourly rate)
@@ -13,6 +14,8 @@
   
 * Build website
   * Prototype with `github.io`
+  * Get hosting site
+  * Evaluate using Django CMS
   * Information architecture
   * Contact form
 
