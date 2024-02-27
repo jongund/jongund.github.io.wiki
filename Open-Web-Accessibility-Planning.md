@@ -5,7 +5,11 @@
   * Consulting (hourly rate)
   * [Workshops](https://github.com/jongund/jongund.github.io/wiki/Web-Accessibility-Workshop-Planning)
 * Marketing
-  * Calling and sending information
+  * Government agencies
+  * Educational institutions
+  * Web development companies
+  * Insurance companies
+  * Epic??
   
 * Build website
   * Prototype with `github.io`
