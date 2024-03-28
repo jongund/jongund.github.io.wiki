@@ -1,6 +1,6 @@
 ## Summary
 
-Building an inclusive online learning environments requires understanding the experience of for people with disabilities using the web.  The four sessions in this workshop provide a foundation for understanding the diverse ways people with disabilities use the web and the technologies and practices to provide equitable access.  Participating in the workshop will provide important context to understanding the requirements of the W3C Web Content Accessibility Guidelines (WCAG). 
+Building an inclusive online learning environments requires understanding the experience of for people with disabilities using the web.  The four sessions in this workshop provide a foundation for understanding the diverse ways people with disabilities use the web and the technologies and practices to provide equitable access.  Participating in the workshop will provide important context to understanding the requirements of the W3C Web Content Accessibility Guidelines (WCAG).  The first two session will be more experiential than technical so people without technical skills can fully participate.  The ARIA session will be more technical and more appropriate for people with skills in designing, coding and testing websites.  
 
 
 ## Session 1: The Experience of Disability
