@@ -1,6 +1,6 @@
 ## Summary
 
-Building an inclusive online learning environments for people with disabilities requires understanding their experience of using the web.  The four sessions in this workshop will provide foundation for people to understand 
+Building an inclusive online learning environments requires understanding the experience of for people with disabilities using the web.  The four sessions in this workshop provide a foundation for understanding the diverse ways people with disabilities use the web and the technologies and practices to provide equitable access.  Participating in the workshop will provide important context to understanding the requirements of the W3C Web Content Accessibility Guidelines (WCAG). 
 
 
 ## Session 1: The Experience of Disability
@@ -9,6 +9,7 @@ Understanding the experience
 
 ### Learning Objectives
 * Demographics of disability and aging
+* Understanding the organization of the W3C Web Content Accessibility Guidelines (WCAG)
 * Understanding operating system accessibility features
 * Understanding how to use a web browser with only the keyboard
 
@@ -27,8 +28,8 @@ Understanding the experience
 
 ### Learning Objectives
 * Understanding how roles, properties and states are used by screen readers
-* Basics of accessible name and descriptions
-* Keyboard support
+* Understanding accessible name and descriptions
+* Keyboard focys
 
 ## Session 4: Understanding ARIA and Keyboard Support
 
