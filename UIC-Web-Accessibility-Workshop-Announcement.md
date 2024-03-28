@@ -15,6 +15,8 @@ This session is designed to help people understand how people with disabilities 
 
 ## Session 2: Structure, Links, Images, Media and Web Editors
 
+This session will introduce the basic operation of screen readers used by people who are blind in accessing online content.  The session will highlight how landmark regions to identify the groups of content on a web page and the use of headings to indicate the structure of content makes it much easer for people using screen readers to understand the content of a web page and to find content of interest to them.  The session will also help people understand the importance of making link text meaningful for screen reader users to make decisions about when to follow a link to new content.  Images are an important way to communicate information and this session will discuss how to describe images based on how they are being used by the author to convey information.  For people with hearing impairments or how are deaf need to have captions for videos and for people who cannot see the video the use of audio descriptions makes the content accessible to them.  Image descriptions, captions and audio descriptions are examples of "+1" teaching strategy by Thomas Tobin from his book "Reach Everyone, Teach Everyone".  The session will conclude with a discussion of web editors and their impact on making web content more accessible.  
+
 ### Learning Objectives
 * Importance of landmarks and headings
 * Effective link text 
