@@ -5,7 +5,7 @@ Building an inclusive online learning environments requires understanding the ex
 
 ## Session 1: The Experience of Disability
 
-This session is designed to help people understand how people with disabilities use web technologies and built-on operating system features designed to support the range of capabilities   
+This session is designed to help people understand how people with disabilities use web technologies and the built-in operating system features designed to support the range of capabilities of people with disabilities.  A disability simulation using the Trace Center TUSK kit will allow people to temporarily experience a wide range of disabilities to complete a web based task.  
 
 ### Learning Objectives
 * Demographics of disability and aging
