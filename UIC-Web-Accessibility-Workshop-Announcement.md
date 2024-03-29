@@ -9,6 +9,9 @@ The first two session are more experiential than technical so people without tec
 
 This session is designed to help participants understand how people with disabilities use web technologies, the organization of the W3C Web Content Accessibility Guidelines and the availability of built-in operating system accessibility features.  A disability simulation using the Trace Center TUSK kit provides a way for particpatns to temporarily experience a particular disability to complete a web based task.  As part of the disability simulation exercise participants will enable some of the built-in operating system accessibility features.  An overview of the how WCAG guidelines are organized, highlighting the level A and AA requirements as the basis for U.S. Section 508 and other international accessibility standards.  
 
+### Duration
+* 90 minutes
+
 ### Learning Objectives
 * Demographics of disability and aging
 * Understanding the organization of the W3C Web Content Accessibility Guidelines (WCAG)
@@ -18,6 +21,9 @@ This session is designed to help participants understand how people with disabil
 ## Session 2: Structure, Links, Images, Media and Web Editors
 
 This session will introduce the operation of screen readers used by people who are blind in accessing online content.  The session will highlight how landmark regions identify the groups of content on a web page and how headings indicate the structure of content making it much easer for people using screen readers to understand the content of a web page and to find content of interest to them.  The session will demonstrate the importance of making link text meaningful for screen reader users to make decisions about when to follow a link.  Images are an important way to communicate information and this session will discuss how to describe images based on how they are being used by the author.  People with hearing impairments need to have captions for videos to understand the audio information and for people who cannot see the video the need for audio descriptions for the to understand the visual content.  Image descriptions, captions and audio descriptions are examples of the "+1" teaching strategy defined in Thomas Tobin book "Reach Everyone, Teach Everyone", just like curb cuts help more than people in wheelchairs the use of descriptions and captions makes content more usable to everyone.  The session will conclude with a discussion of web editors and their impact on making web content more accessible.  
+
+### Duration
+* 90 minutes
 
 ### Learning Objectives
 * Importance of landmarks and headings
@@ -30,12 +36,18 @@ This session will introduce the operation of screen readers used by people who a
 
 ## Session 3: Introduction to ARIA
 
+### Duration
+* 90 minutes
+
 ### Learning Objectives
 * Understanding how roles, properties and states are used by screen readers
 * Understanding accessible name and descriptions
 * Keyboard focys
 
 ## Session 4: Understanding ARIA and Keyboard Support
+
+### Duration
+* 90 minutes
 
 ### Learning Objectives
 * Managing keyboard focus
