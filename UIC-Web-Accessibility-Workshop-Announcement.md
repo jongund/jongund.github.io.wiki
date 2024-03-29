@@ -45,6 +45,9 @@ This session will introduce the operation of screen readers used by people who a
 ### Duration
 * 90 minutes
 
+### Who will benefit
+* Web designers, programmers and quality assurance testers
+
 ### Learning Objectives
 * Understanding how roles, properties and states are used by screen readers
 * Understanding accessible name and descriptions
@@ -54,6 +57,9 @@ This session will introduce the operation of screen readers used by people who a
 
 ### Duration
 * 90 minutes
+
+### Who will benefit
+* Web designers, programmers and quality assurance testers
 
 ### Learning Objectives
 * Managing keyboard focus
