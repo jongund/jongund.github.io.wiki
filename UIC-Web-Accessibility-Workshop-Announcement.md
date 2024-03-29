@@ -13,7 +13,7 @@ This session is designed to help participants understand how people with disabil
 * 90 minutes
 
 ### Who will benefit
-* Anyone with experience using the web and editing 
+* Anyone with experience using the web  
 
 ### Learning Objectives
 * Demographics of disability and aging
@@ -27,6 +27,9 @@ This session will introduce the operation of screen readers used by people who a
 
 ### Duration
 * 90 minutes
+
+### Who will benefit
+* Anyone with experience using the web
 
 ### Learning Objectives
 * Importance of landmarks and headings
