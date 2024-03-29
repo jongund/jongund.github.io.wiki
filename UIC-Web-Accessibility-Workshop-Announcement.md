@@ -42,6 +42,8 @@ This session will introduce the operation of screen readers used by people who a
 
 ## Session 3: Introduction to ARIA
 
+There is a lot of misunderstanding of Accessible Rich Internet Application (ARIA) markup being some magical sauce that makes web pages more accessible.  Many people add ARIA markup to a web page without little understanding of how it changes the experience of screen reader users which often results in content actually being less accessible, since the feature defined by the markup doesn't exist.  An analogy in the phyesical environment is opening a door labeled bathroom, but when you step through the door you fall into a pool.  This session will build a simple widget to dispel the magical nature of ARIA and participants will learn about keyboard focus management, roles, properties and states to create a simple step-by-step checkbox example and compare it the experience of a standard HTML checkbox.  
+
 ### Duration
 * 90 minutes
 
