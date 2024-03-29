@@ -57,6 +57,8 @@ There is a lot of misunderstanding of Accessible Rich Internet Application (ARIA
 
 ## Session 4: Understanding ARIA and Keyboard Support
 
+This session will be a deeper dive into how ARIA can be used to make websites more accessible.  The session will look at examples from the ARIA Authoring Practices to create  
+
 ### Duration
 * 90 minutes
 
