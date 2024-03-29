@@ -12,6 +12,9 @@ This session is designed to help participants understand how people with disabil
 ### Duration
 * 90 minutes
 
+### Who will benefit
+* Anyone with experience using the web and editing 
+
 ### Learning Objectives
 * Demographics of disability and aging
 * Understanding the organization of the W3C Web Content Accessibility Guidelines (WCAG)
