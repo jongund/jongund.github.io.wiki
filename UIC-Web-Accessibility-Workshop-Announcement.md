@@ -7,7 +7,7 @@ The first two session are more experiential than technical so people without tec
 
 ## Session 1: The Experience of Disability
 
-This session is designed to help participants understand how people with disabilities use web technologies, the organization of the W3C Web Content Accessibility Guidelines and the availability of built-in operating system accessibility features.  A disability simulation using the Trace Center TUSK kit provides a way for particpatns to temporarily experience a particular disability to complete a web based task.  As part of the disability simulation exercise participants will enable some of the built-in operating system accessibility features.  An overview of the how WCAG guidelines are organized, highlighting the level A and AA requirements as the basis for U.S. Section 508 and other international accessibility standards.  
+This session is designed to help participants understand how people with disabilities use web technologies, the organization of the W3C Web Content Accessibility Guidelines and the availability of built-in operating system accessibility features.  A disability simulation using the Trace Center TUSK kit provides a way for participants to temporarily experience a particular disability to complete a web based task.  As part of the disability simulation exercise participants will enable some of the built-in operating system accessibility features.  An overview of the how WCAG guidelines are organized, highlighting the level A and AA requirements as the basis for U.S. Section 508 and other international accessibility standards.  
 
 ### Duration
 * 90 minutes
