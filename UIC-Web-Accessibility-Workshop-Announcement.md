@@ -4,9 +4,13 @@ Building an inclusive online learning environments requires understanding the ex
 
 The first two session are more experiential than technical so people without technical skills can fully participate.  The ARIA sessions are more technical and more appropriate for people with skills in designing, coding and testing websites.  
 
-### May 14th
-* 10:30am-12:00pm: The Experience of Disability
-* 1:00pm-2:30pm: The Experience of Disability
+### May 14th (Tuesday)
+* 10:30am-12:00pm: The Experience of Disability (90 minutes)
+* 1:00pm-3:00pm: The Experience of Disability (120 minutes)
+
+### May 15th (Wednesday)
+* 10:30am-12:00pm: Introduction to ARIA (90 minutes)
+* 1:00pm-3:00pm: Understanding ARIA and Keyboard Support (120 minutes)
 
 
 ### May 14th
