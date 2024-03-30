@@ -68,6 +68,7 @@ This session will be a deeper dive into how ARIA can be used to make websites mo
 ### Learning Objectives
 * Managing keyboard focus
 * Choosing roles for describing keyboard interaction
+* Using proerties and states
 * Screen reader support 
 
 
