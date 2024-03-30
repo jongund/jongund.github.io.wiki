@@ -46,7 +46,7 @@ This session will introduce the operation of screen readers used by people who a
 There is a lot of misunderstanding of Accessible Rich Internet Application (ARIA) markup being some magical sauce that makes web pages more accessible.  Many people apply ARIA markup to a web pages with little understanding of how it changes the experience of screen reader users.   This often results in content that is actually less accessible, since the ARIA feature doesn't exist on the web page, which is confusing to the user.  An analogy in the physical environment is opening a door labeled "bathroom", but when you step through the door you fall into a pool.  This session will step-by-step build a simple custom widget to help dispel the magical nature of ARIA.  Participants will learn about keyboard focus management, ARIA roles, ARIA properties and states and supporting high contrast operating system setting in building a checkbox example and compare it the experience of a standard HTML checkbox using screen readers.  
 
 ### Duration
-* 120 minutes
+* 90 minutes
 
 ### Who will benefit
 * Web designers, programmers and quality assurance testers
@@ -61,7 +61,7 @@ There is a lot of misunderstanding of Accessible Rich Internet Application (ARIA
 This session will be a deeper dive into how ARIA can be used to make websites more accessible.  The terms in the ARIA specification are familiar terms used in web and other user interface design which can be deceiving to people new to ARIA.  For example, the "menu" is role is often mistakenly applied to lists of navigation links on a web page because the user interface designer or user interface library called it a "menu".  In this case the appropriate ARIA role is "navigation".  The "menu" role actually identifies a particular keyboard interaction and relationship with "menuitem" and other related roles.  Using the "menu" role in this context is confusing to screen reader users and making the page less accessible.  This session will help participants understand the meaning and use of ARIA roles, properties and states on on web pages to describe the actual behavior of custom widgets.  The session will include looking the use of ARIA web navigation navigational menus.  Pages from UIC will be used to demonstrate the proper and improper use of ARIA markup.   The session will include discussion of keyboard focus management techniques and how accessible names and descriptions are calculated.      
 
 ### Duration
-* 90 minutes
+* 120 minutes
 
 ### Who will benefit
 * Web designers, programmers and quality assurance testers
