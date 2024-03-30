@@ -72,5 +72,6 @@ This session will be a deeper dive into how ARIA can be used to make websites mo
 * Using proerties and states
 * Accessible name and description calculation
 * Screen reader support 
+* Open Source Web Accessibility evaluation tools
 
 
