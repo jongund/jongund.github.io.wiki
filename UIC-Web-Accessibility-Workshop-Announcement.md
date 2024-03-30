@@ -35,7 +35,7 @@ This session is designed to help participants understand how people with disabil
 This session will introduce the operation of screen readers used by people who are blind in accessing online content.  The session will highlight how landmark regions identify the groups of content on a web page and how headings indicate the structure of content making it possible for screen reader users to understand the content of a web page and to find content of interest to them.  The session will demonstrate the importance of making link text meaningful for screen reader users to make decisions about when to follow a link.  Images are an important way to communicate information and this session will discuss how to describe images based on how they are being used by the author.  People with hearing impairments need to have captions for videos to understand the audio information and for people who cannot see the video the need for audio descriptions for the to understand the visual content.  Image descriptions, captions and audio descriptions are examples of the "+1" teaching strategy defined in Thomas Tobin book "Reach Everyone, Teach Everyone", just like curb cuts help more than people in wheelchairs the use of descriptions and captions makes content more usable to everyone.  The session will conclude with a discussion of web editors and their impact on making web content more accessible.  
 
 ### Duration
-* 120 minutes
+* 120 minutes (with 10 minute break)
 
 ### Who will benefit
 * Anyone with experience using the web
@@ -69,7 +69,7 @@ There is a lot of misunderstanding of Accessible Rich Internet Application (ARIA
 This session will be a deeper dive into how ARIA can be used to make websites more accessible.  The terms in the ARIA specification are familiar terms used in web and other user interface design which can be deceiving to people new to ARIA.  For example, the "menu" is role is often mistakenly applied to lists of navigation links on a web page because the user interface designer or user interface library called it a "menu".  In this case the appropriate ARIA role is "navigation".  The "menu" role actually identifies a particular keyboard interaction and relationship with "menuitem" and other related roles.  Using the "menu" role in this context is confusing to screen reader users and making the page less accessible.  This session will help participants understand the meaning and use of ARIA roles, properties and states on on web pages to describe the actual behavior of custom widgets.  The session will include looking the use of ARIA web navigation navigational menus.  Pages from UIC will be used to demonstrate the proper and improper use of ARIA markup.   The session will include discussion of keyboard focus management techniques and how accessible names and descriptions are calculated.      
 
 ### Duration
-* 120 minutes
+* 120 minutes (with 10 minute break)
 
 ### Who will benefit
 * Web designers, programmers and quality assurance testers
