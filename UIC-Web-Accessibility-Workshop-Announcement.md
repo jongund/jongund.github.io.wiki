@@ -6,7 +6,7 @@ The first two session are more experiential than technical so people without tec
 
 ### May 14th (Tuesday)
 * 10:30am-12:00pm: The Experience of Disability (90 minutes)
-* 1:00pm-3:00pm: The Experience of Disability (120 minutes)
+* 1:00pm-3:00pm: Structure, Links, Images, Media and Web Editors (120 minutes)
 
 ### May 15th (Wednesday)
 * 10:30am-12:00pm: Introduction to ARIA (90 minutes)
