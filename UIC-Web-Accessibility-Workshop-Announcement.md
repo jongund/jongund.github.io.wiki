@@ -69,6 +69,7 @@ This session will be a deeper dive into how ARIA can be used to make websites mo
 * Managing keyboard focus
 * Choosing roles for describing keyboard interaction
 * Using proerties and states
+* Accessible name and description calculation
 * Screen reader support 
 
 
