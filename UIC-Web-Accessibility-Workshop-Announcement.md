@@ -57,7 +57,7 @@ There is a lot of misunderstanding of Accessible Rich Internet Application (ARIA
 
 ## Session 4: Understanding ARIA and Keyboard Support
 
-This session will be a deeper dive into how ARIA can be used to make websites more accessible.  The session will help participants understand how roles, properties and states describe 
+This session will be a deeper dive into how ARIA can be used to make websites more accessible.  The terms in the ARIA specification are familiar terms used in web and other user interface design which can be deceiving to people new to ARIA.  For example, the "menu" is role is often mistakenly applied to lists of navigation links on a web page because the user interface designer or user interface library called it a menu.  In this case the appropriate role is the "navigation" role.  The "menu" role actually identifies a particular keyboard interaction and relationship with "menuitem" roles.  Using the "menu" role would be very confusing to people using screen readers.    
 
 ### Duration
 * 90 minutes
