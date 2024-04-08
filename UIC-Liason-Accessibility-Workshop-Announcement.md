@@ -91,4 +91,3 @@ He has participated in the W3C Web Accessibility Initiative (WAI) since its ince
 He has taught numerous online courses and workshops on accessible web design including courses on using the W3C Accessible Rich Internet Application (ARIA) specifications to create accessible web applications. He also presents at national conferences on web accessibility.
 
 He is a Certified Web Accessibility Professional (CWAP) from the International Association of Accessibility Professionals (IAAP). He holds a B.S. and M.S. in Electrical and Computer Engineering and a Ph.D. in Industrial Engineering (Human Factors) all from the University of Wisconsin at Madison.
-
